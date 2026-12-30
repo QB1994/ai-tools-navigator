@@ -224,6 +224,16 @@
           ]
         },
         {
+          "name": "LobbyClip",
+          "description": "把两张人物或宠物照片制作成短双人 AI 视频，适合朋友、情侣与宠物合拍。视频按次付费、无订阅；照片布局预览和 PNG 下载免费且无需登录。",
+          "url": "https://www.lobbyclip.com/",
+          "tags": [
+            "图生视频",
+            "双人合拍",
+            "按次付费"
+          ]
+        },
+        {
           "name": "Sora",
           "description": "OpenAI的视频生成模型，能够创建逼真的视频内容",
           "url": "https://openai.com/sora",
